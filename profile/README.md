@@ -6,11 +6,12 @@
 
 Bindable makes AI agents accountable so teams can delegate more to AI with confidence.
 
-We’re in beta and inviting teams building, deploying, or governing agentic systems to help shape Bindable.
+The beta program is now complete and Bindable is Live! Thanks to our developers for validating the technology.
+
+We are looking for 10 AI agent developers in procurement, supply-chain, financial, customer-service and business ops. Participants receive free access, founding team discussion and opportunity to shape the product
 
 ## Explore
 
 - [Bindable Gate](https://github.com/bindable-ai/gate) — Our public repository. See its README for what’s available and how to use it.
-- [Request beta access](https://www.bindable-ai.com/request-access) — Tell us what you’re building or exploring.
 
-[Learn more about Bindable](https://www.bindable-ai.com/)
+[Try Bindable at](https://www.bindable-ai.com/)
