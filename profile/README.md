@@ -18,7 +18,7 @@ From there, you can choose to Track o Control your agent's actions. Track to rev
 
 ## What you can do with Bindable
 
-The same integration can support Tracking and Control modes. For example:
+Bindable supports Tracking and Control in one integration. Examples:
 
 | Agent | Tracking mode | Control mode |
 | --- | --- | --- |
