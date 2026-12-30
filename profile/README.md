@@ -30,7 +30,7 @@ Bindable supports Tracking and Control in one integration. Examples:
 
 Keep your existing agent, model, harness and tools. Add an Action Gate at a point in the action path you control, before a selected tool call, API request or workflow step executes.
 
-The Gate submits the proposed action to Bindable for review and enforces the recorded decision. The Gate governs only actions routed through it. A recorded release does not establish that the downstream operation completed.
+The Gate submits your agent's proposed action to Bindable for review and enforces the recorded decision. The Gate governs actions routed through it.
 
 ![A generic agent harness with user and LLM request and response paths, memory and session state connected to the agent loop, and Bindable Action Gate before selected tool execution. Hosted Action Review sits outside the harness.](./assets/bindable-generic-agent-harness.svg)
 
