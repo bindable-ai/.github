@@ -6,8 +6,6 @@
 
 Bindable AI is an action governance service for AI agents. It helps you control the actions your agents take and give your customers independently verifiable accountability records.
 
-[Get started](#get-started)
-
 ## What Bindable does
 
 Bindable provides three capabilities:
