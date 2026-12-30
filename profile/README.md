@@ -58,20 +58,20 @@ Bindable's basic service is free, but you need an account to use the service. Tw
 
 ### Start with Claude Code
 
-With Python 3.10 or newer and `pipx` installed, run:
+1. With Python 3.10 or newer and `pipx` installed, run:  
 
 ```bash
 pipx install bindable
 bindable setup --client claude-code --name "My agent"
 ```
 
-Follow the CLI and client prompts to register or sign in and connect your agent. Check the connection with:
+2. Follow the CLI and client prompts to register or sign in and connect your agent. Check the connection with:  
 
 ```bash
 bindable gate status --agent "My agent"
 ```
 
-See the [Bindable CLI quickstart](https://github.com/bindable-ai/cli#quick-start) for further instructions.
+3. See the [Bindable CLI quickstart](https://github.com/bindable-ai/cli#quick-start) for further instructions.  
 
 ### Integrate with your application
 
