@@ -14,7 +14,7 @@ Bindable provides three capabilities:
 - **Action Review:** Bindable evaluates a proposed action and records its decision before the action can be released.
 - **Action Gate:** The Gate releases or blocks the proposed action based on the review and reports the outcome.
 
-Choose an Action Governance mode for each agent. Tracking mode records review decisions and reported outcomes without adding customer-defined action restrictions. Control mode also evaluates proposed actions against customer-defined business conditions. You can switch between the modes at any time.
+From there, you can choose to Track o Control your agent's actions. Tracking mode records review decisions and reported outcomes without adding customer-defined action restrictions. Control mode also evaluates proposed actions against customer-defined business conditions. Switch between the modes at any time.
 
 ## What you can do with Bindable
 
