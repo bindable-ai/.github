@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="501" viewBox="0 0 1040 501" role="img" aria-labelledby="generic-title generic-desc" font-family="Lato, system-ui, sans-serif"><title id="generic-title">Where Bindable fits in an agent harness</title><desc id="generic-desc">A user and LLM exchange requests and responses with the agent loop. The harness maintains memory and session state. For selected tool actions the loop calls the Bindable Action Gate, which sends a proposal to the separately hosted Action Review service and receives its recorded decision. Only released actions proceed to tools; blocked actions stop at the Gate. Tool responses return through the action path.</desc><defs><marker id="generic-arrow" viewBox="0 0 7 7" refX="6" refY="3.5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7 Z" fill="#7B8299"/></marker></defs>
+<rect x="0.5" y="0.5" width="1039" height="500" rx="16" fill="#0F1B44" stroke="#B2C7FF" stroke-width="1" stroke-opacity="0.3"/>
+<text x="32" y="34" font-size="12" font-weight="700" fill="#F29462" text-anchor="start" letter-spacing="1.7">WHERE BINDABLE FITS IN AN AGENT HARNESS</text>
+<rect x="182" y="64" width="640" height="379" rx="13" fill="#070D20" stroke="#FAD4C0" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="202" y="88" font-size="12" font-weight="700" fill="#C8BE9A" text-anchor="start" letter-spacing="1.1">AGENT HARNESS</text>
+<rect x="25" y="117" width="118" height="56" rx="10" fill="#B2C7FF" stroke="#8CABFF" stroke-width="1" />
+<text x="84" y="150" font-size="15" font-weight="700" fill="#051644" text-anchor="middle">User / client</text>
+<rect x="890" y="117" width="125" height="56" rx="10" fill="#AA9CBA" stroke="#9583A9" stroke-width="1" />
+<text x="952.5" y="150" font-size="15" font-weight="700" fill="#051644" text-anchor="middle">LLM</text>
+<rect x="400" y="111" width="236" height="66" rx="10" fill="#FAD4C0" stroke="#F7BFA1" stroke-width="1" />
+<text x="518" y="141" font-size="15" font-weight="700" fill="#051644" text-anchor="middle">Agent loop</text>
+<text x="518" y="159" font-size="13" font-weight="400" fill="#4B5563" text-anchor="middle">Orchestration code</text>
+<rect x="205" y="221" width="163" height="58" rx="10" fill="#FAD4C0" stroke="#F7BFA1" stroke-width="1" />
+<text x="286.5" y="247" font-size="15" font-weight="700" fill="#051644" text-anchor="middle">Memory</text>
+<text x="286.5" y="265" font-size="13" font-weight="400" fill="#4B5563" text-anchor="middle">Session state</text>
+<rect x="414" y="235" width="222" height="60" rx="10" fill="#051644" stroke="#4C6EF5" stroke-width="1" />
+<svg x="427" y="247" width="36" height="36" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="60" ry="60" fill="#0B1535"></rect>
+  <path d="M84 77V354A75 75 0 0 0 159 429H377A62 62 0 0 0 439 367" stroke="#216EFE" stroke-width="57" fill="none"></path>
+  <path fill="#FFFFFF" d="M281.39 345.4L173.87 345.4L173.87 76.22L272.9 76.22Q300.79 76.22 320.38 81.39Q339.96 86.57 352.34 95.99Q364.72 105.41 370.35 118.9Q375.99 132.38 375.99 149.01L375.99 149.01Q375.99 158.06 373.4 166.47Q370.81 174.88 365.27 182.27Q359.73 189.66 351.05 195.66Q342.36 201.66 330.17 206.1L330.17 206.1Q356.77 212.56 369.52 227.07Q382.27 241.57 382.27 264.29L382.27 264.29Q382.27 281.48 375.62 296.26Q368.97 311.04 356.13 322.03Q343.29 333.02 324.44 339.21Q305.6 345.4 281.39 345.4L281.39 345.4M279.92 231.22L236.32 231.22L236.32 298.29L280.29 298.29Q292.66 298.29 300.52 295.15Q308.37 292.01 312.8 287.02Q317.24 282.03 318.9 275.75Q320.56 269.47 320.56 263L320.56 263Q320.56 255.61 318.62 249.7Q316.68 243.79 311.97 239.72Q307.26 235.66 299.5 233.44Q291.74 231.22 279.92 231.22L279.92 231.22M236.32 122.96L236.32 189.47L268.83 189.47Q279.18 189.47 287.49 187.99Q295.8 186.51 301.62 182.82Q307.44 179.12 310.49 172.66Q313.54 166.19 313.54 156.4L313.54 156.4Q313.54 146.79 311.14 140.42Q308.74 134.05 303.75 130.17Q298.76 126.29 291.09 124.62Q283.43 122.96 272.9 122.96L272.9 122.96L236.32 122.96"></path>
+  <path fill="#FFFFFF" d="M410.63 316.77L410.63 316.77Q410.63 310.87 412.85 305.79Q415.06 300.71 418.91 296.94Q422.76 293.17 428.01 290.95Q433.25 288.74 439.48 288.74L439.48 288.74Q445.54 288.74 450.79 290.95Q456.03 293.17 459.97 296.94Q463.9 300.71 466.11 305.79Q468.33 310.87 468.33 316.77L468.33 316.77Q468.33 322.67 466.11 327.83Q463.9 332.99 459.97 336.76Q456.03 340.53 450.79 342.66Q445.54 344.79 439.48 344.79L439.48 344.79Q433.25 344.79 428.01 342.66Q422.76 340.53 418.91 336.76Q415.06 332.99 412.85 327.83Q410.63 322.67 410.63 316.77"></path></svg>
+<text x="475" y="260" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">Action Gate</text>
+<text x="475" y="277" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="start">Before selected actions</text>
+<text x="929.5" y="223" font-size="11" font-weight="700" fill="#C8BE9A" text-anchor="middle" letter-spacing="0.9">HOSTED SERVICE</text>
+<rect x="844" y="235" width="171" height="60" rx="10" fill="#051644" stroke="#4C6EF5" stroke-width="1" />
+<svg x="856" y="247" width="36" height="36" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="60" ry="60" fill="#0B1535"></rect>
+  <path d="M84 77V354A75 75 0 0 0 159 429H377A62 62 0 0 0 439 367" stroke="#216EFE" stroke-width="57" fill="none"></path>
+  <path fill="#FFFFFF" d="M281.39 345.4L173.87 345.4L173.87 76.22L272.9 76.22Q300.79 76.22 320.38 81.39Q339.96 86.57 352.34 95.99Q364.72 105.41 370.35 118.9Q375.99 132.38 375.99 149.01L375.99 149.01Q375.99 158.06 373.4 166.47Q370.81 174.88 365.27 182.27Q359.73 189.66 351.05 195.66Q342.36 201.66 330.17 206.1L330.17 206.1Q356.77 212.56 369.52 227.07Q382.27 241.57 382.27 264.29L382.27 264.29Q382.27 281.48 375.62 296.26Q368.97 311.04 356.13 322.03Q343.29 333.02 324.44 339.21Q305.6 345.4 281.39 345.4L281.39 345.4M279.92 231.22L236.32 231.22L236.32 298.29L280.29 298.29Q292.66 298.29 300.52 295.15Q308.37 292.01 312.8 287.02Q317.24 282.03 318.9 275.75Q320.56 269.47 320.56 263L320.56 263Q320.56 255.61 318.62 249.7Q316.68 243.79 311.97 239.72Q307.26 235.66 299.5 233.44Q291.74 231.22 279.92 231.22L279.92 231.22M236.32 122.96L236.32 189.47L268.83 189.47Q279.18 189.47 287.49 187.99Q295.8 186.51 301.62 182.82Q307.44 179.12 310.49 172.66Q313.54 166.19 313.54 156.4L313.54 156.4Q313.54 146.79 311.14 140.42Q308.74 134.05 303.75 130.17Q298.76 126.29 291.09 124.62Q283.43 122.96 272.9 122.96L272.9 122.96L236.32 122.96"></path>
+  <path fill="#FFFFFF" d="M410.63 316.77L410.63 316.77Q410.63 310.87 412.85 305.79Q415.06 300.71 418.91 296.94Q422.76 293.17 428.01 290.95Q433.25 288.74 439.48 288.74L439.48 288.74Q445.54 288.74 450.79 290.95Q456.03 293.17 459.97 296.94Q463.9 300.71 466.11 305.79Q468.33 310.87 468.33 316.77L468.33 316.77Q468.33 322.67 466.11 327.83Q463.9 332.99 459.97 336.76Q456.03 340.53 450.79 342.66Q445.54 344.79 439.48 344.79L439.48 344.79Q433.25 344.79 428.01 342.66Q422.76 340.53 418.91 336.76Q415.06 332.99 412.85 327.83Q410.63 322.67 410.63 316.77"></path></svg>
+<text x="904" y="270" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">Action Review</text>
+<rect x="414" y="357" width="222" height="58" rx="10" fill="#FAD4C0" stroke="#F7BFA1" stroke-width="1" />
+<text x="525" y="383" font-size="15" font-weight="700" fill="#051644" text-anchor="middle">Tool execution</text>
+<text x="525" y="401" font-size="13" font-weight="400" fill="#4B5563" text-anchor="middle">File system · Web · APIs · MCPs</text>
+<path d="M143 130 L400 130" fill="none" stroke="#7B8299" stroke-width="1.6"/>
+<polygon points="400,130 392,134 392,126" fill="#7B8299"/>
+<text x="271" y="121" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="middle">Request</text>
+<path d="M400 160 L143 160" fill="none" stroke="#7B8299" stroke-width="1.6"/>
+<polygon points="143,160 151,156 151,164" fill="#7B8299"/>
+<text x="271" y="176" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="middle">Response</text>
+<path d="M636 130 L890 130" fill="none" stroke="#7B8299" stroke-width="1.6"/>
+<polygon points="890,130 882,134 882,126" fill="#7B8299"/>
+<text x="763" y="121" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="middle">Request</text>
+<path d="M890 160 L636 160" fill="none" stroke="#7B8299" stroke-width="1.6"/>
+<polygon points="636,160 644,156 644,164" fill="#7B8299"/>
+<text x="763" y="176" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="middle">Response</text>
+<path d="M435 177 V202 H287 V221" fill="none" stroke="#7B8299" stroke-width="1.6"/>
+<polygon points="287,221 283,213 291,213" fill="#7B8299"/>
+<polygon points="435,177 439,185 431,185" fill="#7B8299"/>
+<text x="360" y="195" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="middle">Read / write</text>
+<path d="M488 177 V235" fill="none" stroke="#7B8299" stroke-width="1.6"/>
+<polygon points="488,235 484,227 492,227" fill="#7B8299"/>
+<text x="480" y="216" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="end">Tool call</text>
+<path d="M563 235 V177" fill="none" stroke="#7B8299" stroke-width="1.6"/>
+<polygon points="563,177 567,185 559,185" fill="#7B8299"/>
+<text x="571" y="216" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="start">Result</text>
+<path d="M636 249 H844" fill="none" stroke="#7B8299" stroke-width="1.6"/>
+<polygon points="844,249 836,253 836,245" fill="#7B8299"/>
+<text x="740" y="240" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="middle">Proposal</text>
+<path d="M844 280 H636" fill="none" stroke="#7B8299" stroke-width="1.6"/>
+<polygon points="636,280 644,276 644,284" fill="#7B8299"/>
+<text x="740" y="295" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="middle">Recorded decision</text>
+<path d="M488 295 V357" fill="none" stroke="#7B8299" stroke-width="1.6"/>
+<polygon points="488,357 484,349 492,349" fill="#7B8299"/>
+<text x="480" y="329" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="end">Release/block</text>
+<path d="M563 357 V295" fill="none" stroke="#7B8299" stroke-width="1.6"/>
+<polygon points="563,295 567,303 559,303" fill="#7B8299"/>
+<text x="571" y="329" font-size="13" font-weight="400" fill="#C8BE9A" text-anchor="start">Tool response</text>
+<text x="32" y="476" font-size="14" font-weight="400" fill="#C8BE9A" text-anchor="start">Generic harness model inspired by Andrew Ng's DeepLearning.AI agent harness illustration.</text>
+</svg>
